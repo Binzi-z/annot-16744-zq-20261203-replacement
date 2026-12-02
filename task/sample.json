@@ -1,0 +1,49 @@
+{
+  "batches": [
+    {
+      "id": "record-a",
+      "start": 0,
+      "end": 12
+    }
+  ],
+  "transfers": [
+    {
+      "id": "t-1",
+      "batch": "record-a",
+      "start": 3,
+      "end": 8
+    }
+  ],
+  "holds": [
+    {
+      "batch": "record-a",
+      "start": 5,
+      "end": 7
+    }
+  ],
+  "confirmations": [
+    {
+      "batch": "record-a",
+      "start": 4,
+      "end": 9
+    }
+  ],
+  "revision": {
+    "holds": [
+      {
+        "id": "a",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "id": "b",
+        "start": 7,
+        "end": 10
+      }
+    ],
+    "sameTimeOrder": [
+      "transfers",
+      "hold_release"
+    ]
+  }
+}
